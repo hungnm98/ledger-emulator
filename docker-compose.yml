@@ -1,0 +1,186 @@
+services:
+  speculos-btc-1:
+    image: ghcr.io/ledgerhq/speculos:latest
+    command: >
+      /speculos/apps/btc-nanox-app.elf
+      --model nanox
+      --display headless
+      -a 25
+      --seed "seed btc 1 fixed"
+      --apdu-port 40001
+      --api-port 5001
+    volumes:
+      - ./btc:/speculos/apps
+    ports:
+      - "40001:40001"
+      - "5001:5001"
+    restart: unless-stopped
+
+  speculos-btc-2:
+    image: ghcr.io/ledgerhq/speculos:latest
+    command: >
+      /speculos/apps/btc-nanox-app.elf
+      --model nanox
+      --display headless
+      -a 25
+      --seed "seed btc 2 fixed"
+      --apdu-port 40002
+      --api-port 5002
+    volumes:
+      - ./btc:/speculos/apps
+    ports:
+      - "40002:40002"
+      - "5002:5002"
+    restart: unless-stopped
+
+  speculos-btc-test-1:
+    image: ghcr.io/ledgerhq/speculos:latest
+    command: >
+      /speculos/apps/btc-test-nanox-app.elf
+      --model nanox
+      --display headless
+      -a 25
+      --seed "seed btc test 1 fixed"
+      --apdu-port 40041
+      --api-port 5041
+    volumes:
+      - ./btc-test:/speculos/apps
+    ports:
+      - "40041:40041"
+      - "5041:5041"
+    restart: unless-stopped
+
+  speculos-btc-test-2:
+    image: ghcr.io/ledgerhq/speculos:latest
+    command: >
+      /speculos/apps/btc-test-nanox-app.elf
+      --model nanox
+      --display headless
+      -a 25
+      --seed "seed btc test 2 fixed"
+      --apdu-port 40042
+      --api-port 5042
+    volumes:
+      - ./btc-test:/speculos/apps
+    ports:
+      - "40042:40042"
+      - "5042:5042"
+    restart: unless-stopped
+
+  speculos-btc-test-3:
+    image: ghcr.io/ledgerhq/speculos:latest
+    command: >
+      /speculos/apps/btc-test-nanox-app.elf
+      --model nanox
+      --display headless
+      -a 25
+      --seed "seed btc test 3 fixed"
+      --apdu-port 40043
+      --api-port 5043
+    volumes:
+      - ./btc-test:/speculos/apps
+    ports:
+      - "40043:40043"
+      - "5043:5043"
+    restart: unless-stopped
+
+  speculos-tron-1:
+    image: ghcr.io/ledgerhq/speculos:latest
+    command: >
+      /speculos/apps/trx-nanox-app.elf
+      --model nanox
+      --display headless
+      -a 25
+      --seed "seed btc 1 fixed"
+      --apdu-port 40011
+      --api-port 5011
+    volumes:
+      - ./trx:/speculos/apps
+    ports:
+      - "40011:40011"
+      - "5011:5011"
+    restart: unless-stopped
+
+  speculos-tron-2:
+    image: ghcr.io/ledgerhq/speculos:latest
+    command: >
+      /speculos/apps/trx-nanox-app.elf
+      --model nanox
+      --display headless
+      -a 25
+      --seed "seed btc 2 fixed"
+      --apdu-port 40012
+      --api-port 5012
+    volumes:
+      - ./trx:/speculos/apps
+    ports:
+      - "40012:40012"
+      - "5012:5012"
+    restart: unless-stopped
+  speculos-eth-1:
+    image: ghcr.io/ledgerhq/speculos:latest
+    command: >
+      /speculos/apps/eth-nanox-app.elf
+      --model nanox
+      --display headless
+      -a 25
+      --seed "seed btc 1 fixed"
+      --apdu-port 40021
+      --api-port 5021
+    volumes:
+      - ./eth:/speculos/apps
+    ports:
+      - "40021:40021"
+      - "5021:5021"
+    restart: unless-stopped
+
+  speculos-eth-2:
+    image: ghcr.io/ledgerhq/speculos:latest
+    command: >
+      /speculos/apps/eth-nanox-app.elf
+      --model nanox
+      --display headless
+      -a 25
+      --seed "seed btc 2 fixed"
+      --apdu-port 40022
+      --api-port 5022
+    volumes:
+      - ./eth:/speculos/apps
+    ports:
+      - "40022:40022"
+      - "5022:5022"
+    restart: unless-stopped
+
+  speculos-sol-1:
+    image: ghcr.io/ledgerhq/speculos:latest
+    command: >
+      /speculos/apps/sol-nanox-app.elf
+      --model nanox
+      --display headless
+      -a 25
+      --seed "seed btc 1 fixed"
+      --apdu-port 40031
+      --api-port 5031
+    volumes:
+      - ./sol:/speculos/apps
+    ports:
+      - "40031:40031"
+      - "5031:5031"
+    restart: unless-stopped
+
+  speculos-sol-2:
+    image: ghcr.io/ledgerhq/speculos:latest
+    command: >
+      /speculos/apps/sol-nanox-app.elf
+      --model nanox
+      --display headless
+      -a 25
+      --seed "seed btc 2 fixed"
+      --apdu-port 40032
+      --api-port 5032
+    volumes:
+      - ./sol:/speculos/apps
+    ports:
+      - "40032:40032"
+      - "5032:5032"
+    restart: unless-stopped
